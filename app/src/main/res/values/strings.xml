@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Трекер Привычек и Сна</string>
+    <string name="habits_title">Привычки</string>
+    <string name="sleep_title">Сон</string>
+    <string name="stats_title">Статистика</string>
+</resources>
